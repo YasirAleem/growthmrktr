@@ -18,6 +18,14 @@ Results are prioritized and ranked automatically by the orchestrator.
 ### Meta Ads Integration
 Connects directly to Meta Graph API v21.0 (Facebook/Instagram) to pull live campaign KPIs — impressions, clicks, spend, ROAS, CTR, CPC, and more.
 
+### Funnel Tracker (GoHighLevel)
+Full CRM pipeline integration with GoHighLevel (GHL) that syncs all opportunities and maps them through a 7-stage conversion funnel (New Lead → Engaged → Intake Sent → Consult Sent → Deposit Paid → Scheduled → Won). Features include:
+- Paginated opportunity sync with contact deduplication (matches GHL UI behaviour)
+- Source attribution — win rate and revenue broken down by lead source
+- Daily new lead trend chart
+- Funnel KPI tracker — compare conversion rates across up to 3 custom date periods vs. targets
+- CSV export of raw leads
+
 ## Tech Stack
 
 | Layer | Technology |
@@ -25,7 +33,7 @@ Connects directly to Meta Graph API v21.0 (Facebook/Instagram) to pull live camp
 | Frontend | React 18, TypeScript, Vite, Tailwind CSS, React Router |
 | Backend | Node.js, Express, TypeScript |
 | AI | Anthropic Claude (`claude-opus-4-6`) with extended thinking + streaming |
-| External API | Meta Graph API v21.0 |
+| External APIs | Meta Graph API v21.0, GoHighLevel (LeadConnector) API |
 | Storage | File-based JSON (no database required) |
 | Monorepo | npm workspaces |
 
@@ -42,6 +50,7 @@ Connects directly to Meta Graph API v21.0 (Facebook/Instagram) to pull live camp
 - Node.js 18+
 - Anthropic API key
 - (Optional) Meta Ads account for live data
+- (Optional) GoHighLevel account for Funnel Tracker
 
 ### Setup
 
@@ -93,7 +102,6 @@ growthmrktr/
 - [ ] Dashboard with cross-campaign overview
 - [ ] Ad Insights deep-dive page
 - [ ] Media Planner
-- [ ] Funnel Tracker
 - [ ] Reports & export
 - [ ] Multi-tenant support
 - [ ] Auth layer
