@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.env
+*.db
+*.db-shm
+*.db-wal
+
+# Local data files (contain real credentials/client data)
+data/
+
+# macOS
+.DS_Store
+
+# Claude Code local settings
+.claude/
