@@ -25,6 +25,7 @@ export default function App() {
             <Route path="/media-planner" element={<MediaPlanner />} />
             <Route path="/note-taker" element={<NoteTaker />} />
             <Route path="/funnel-tracker" element={<FunnelTracker />} />
+            <Route path="/billing" element={<Placeholder title="Billing" />} />
             <Route path="/shared-links" element={<Placeholder title="Shared Links" />} />
             <Route path="/testing" element={<Placeholder title="Testing" />} />
             <Route path="/reports" element={<Placeholder title="Reports" />} />

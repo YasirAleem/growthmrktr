@@ -2,7 +2,7 @@ import { NavLink } from 'react-router-dom';
 import {
   LayoutDashboard, BookOpen, Plug, ChevronDown,
   Target, BarChart2, Calendar, FileText, TrendingUp,
-  Link2, Lightbulb, TestTube, FileBarChart, ClipboardList,
+  Link2, Lightbulb, TestTube, FileBarChart, ClipboardList, Receipt,
 } from 'lucide-react';
 
 const NAV_ITEMS = [
@@ -13,6 +13,7 @@ const NAV_ITEMS = [
 
 const TOOLS = [
   { to: '/budget-pacer', icon: Target, label: 'Budget Pacer' },
+  { to: '/billing', icon: Receipt, label: 'Billing' },
   { to: '/ad-insights', icon: BarChart2, label: 'Ad Performance' },
   { to: '/media-planner', icon: Calendar, label: 'Media Planner' },
   { to: '/note-taker', icon: FileText, label: 'Note Taker' },
